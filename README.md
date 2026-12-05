@@ -1,7 +1,8 @@
 # 🎮 Tetris – Python
-
 A classic **Tetris game** built with Python and Pygame. The game features seven standard Tetromino shapes, real-time movement and rotation, collision detection, line clearing, dynamic difficulty progression, player score tracking, and an all-time leaderboard visualization.
 
+## HISTORY
+In the mid-1980s, Pajitnov created Tetris in his spare time while working at the Dorodnitsyn Computing Center of the Academy of Sciences. He initially programmed it in Pascal for the Elektronika 60 in about three weeks, then spent over two months porting it to the IBM PC using Turbo Pascal with help from Dmitry Pavlovsky and Vadim Gerasimov. Floppy disk copies were distributed freely throughout Moscow before spreading to Eastern Europe. Robert Stein of Andromeda Software saw Tetris in Hungary and contacted the Dorodnitsyn Computing Center to secure a license to release it commercially. Stein sublicensed it to Mirrorsoft in the UK and Spectrum HoloByte in the US. Both companies released Tetris in 1988 to commercial success and sublicensed to additional companies, including Henk Rogers' Bullet-Proof Software. Rogers negotiated with Nikolai Belikov, director of Elektronorgtechnica, the state-owned organization in charge of licensing Soviet software, to license Tetris to Nintendo for the Game Boy and Nintendo Entertainment System (NES); both versions were released in 1989.
 ## ✨ Features
 
 - **Classic Tetris Gameplay:** Play with all seven standard Tetromino shapes (I, O, T, S, Z, J, L).
